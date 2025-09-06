@@ -1,0 +1,10 @@
+langchain
+openai
+chromadb
+tiktoken
+streamlit
+pypdf
+python-multipart
+sentence_transformers
+langchain-community
+PyPDF2
